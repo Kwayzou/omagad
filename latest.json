@@ -1,5 +1,5 @@
 {
-  "version": "3.7.0",
-  "notes": "OMAGAD 3.7.0\n• Nouveau module DOWNAGAD : colle un lien YouTube, Instagram, TikTok, Vimeo, SoundCloud, X… et télécharge\n• Vidéo jusqu'en 8K / 4K, en MP4 lisible par DaVinci (converti si besoin), en original ou en ProRes 422\n• Son en MP3 320k, WAV, M4A ou FLAC ; photo (miniature / image) en JPG ou PNG ; playlists entières ; extrait d'un passage seulement\n• Le lien copié est repéré tout seul en ouvrant le module ; plusieurs liens d'un coup ; file de téléchargements avec progression\n• Vidéos privées : utilise la session de ton navigateur (Safari, Chrome, Firefox…)\n• Panneau OMAGAD dans DaVinci : colle un lien, le fichier arrive dans le Media Pool (chutier DOWNAGAD), comme Direct Download (réinstalle le panneau)\n• Accueil en carrousel : fais défiler les modules de gauche à droite (flèches, trackpad, glisser, ← →)",
-  "file": "updates/omagad-update-3.7.0.zip"
+  "version": "3.8.0",
+  "notes": "OMAGAD 3.8.0\n• Plus d'animation au lancement : l'app s'ouvre directement sur l'accueil\n• Nouvelle charte façon DaVinci : gris neutres, boutons à plat, accent orange, plus compact\n• Barre des pages en bas (comme DaVinci) : Accueil, Clipagad, Liveagad, Sonagad, Rsvagad, Downagad, accessible partout\n• Plus fluide : plus de flous en arrière-plan ni d'animations en boucle, transitions plus courtes, moins de vérifications en tâche de fond",
+  "file": "updates/omagad-update-3.8.0.zip"
 }
