@@ -1,5 +1,5 @@
 {
-  "version": "3.9.0",
-  "notes": "OMAGAD 3.9.0\n• Nouveau logo\n• Nouveaux noms des modules : REEL (vlogs → clips), STAGE (sets DJ), DECLIP (son saturé), RESCUE (fichiers .RSV), FETCH (téléchargement)\n• REEL : nouveau style « Clean » façon vlog TikTok : texte blanc en minuscules, police Inter, sans contour ni halo, apparition en fondu, sans bruitage. Claude écrit des accroches plus naturelles\n• Dans « Style » : Clean, Clean encadré (cadre blanc, comme le texte TikTok) et ton ancien style (3.8) si tu veux y revenir\n• FETCH : le menu « Connexion » ne se referme plus tout seul\n• FETCH : l'analyse ne tourne plus en rond : si macOS attend ton accord pour le trousseau (Chrome, Brave, Edge), OMAGAD te le dit, et s'arrête au bout de 75 s avec une explication\n• Panneau DaVinci mis à jour avec les nouveaux noms (réinstalle-le)",
-  "file": "updates/omagad-update-3.9.0.zip"
+  "version": "3.9.1",
+  "notes": "OMAGAD 3.9.1\n• Nouveau logo : trois clips verticaux en éventail\n• FETCH : la grande ligne orange qui traversait l'écran pendant l'analyse a disparu (c'était la roue de chargement, déformée)",
+  "file": "updates/omagad-update-3.9.1.zip"
 }
