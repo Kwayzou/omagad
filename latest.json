@@ -1,5 +1,5 @@
 {
-  "version": "3.9.2",
-  "notes": "OMAGAD 3.9.2\n• Nouveau logo : anneau en verre bleu (ciel → foncé)",
-  "file": "updates/omagad-update-3.9.2.zip"
+  "version": "3.10.0",
+  "notes": "ORBIT 3.10.0\n• OMAGAD s'appelle maintenant ORBIT (l'app se renomme toute seule au premier lancement ; tes projets et réglages sont conservés)\n• Couleurs de l'app assorties au logo : accent bleu partout\n• Panneau DaVinci : nouveau nom et mêmes couleurs que l'app (réinstalle-le)",
+  "file": "updates/omagad-update-3.10.0.zip"
 }
