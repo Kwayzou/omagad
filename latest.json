@@ -1,5 +1,5 @@
 {
-  "version": "3.13.0",
-  "notes": "ORBIT 3.13.0\n• Nouveau module DASH : un jeu de rythme façon Geometry Dash, directement dans ORBIT\n• 3 niveaux (Blue Orbit, Pink Stage, Red Declip), du facile au difficile, avec musique générée au tempo\n• Cube qui saute, vaisseau, tremplins, anneaux, mode entraînement avec points de passage, records et nombre d'essais\n• Espace / ↑ / clic pour sauter, Échap pause, R recommencer, M couper le son",
-  "file": "updates/omagad-update-3.13.0.zip"
+  "version": "3.14.0",
+  "notes": "ORBIT 3.14.0\n• Nouveau module RUSH : une course sans fin sur 3 voies, façon runner de métro\n• Esquive les trains (ou monte dessus par les rampes), saute les barrières basses, glisse sous les hautes\n• Pièces, et 5 bonus : aimant, jetpack, score ×2, super baskets, bouclier\n• Boutique : bonus plus longs et tenues pour ton coureur, record et pièces sauvegardés\n• Clavier (← → ↑ ↓ / Espace) ou glisser à la souris ; la vitesse monte au fil de la course",
+  "file": "updates/omagad-update-3.14.0.zip"
 }
