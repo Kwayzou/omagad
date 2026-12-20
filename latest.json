@@ -1,5 +1,5 @@
 {
-  "version": "3.10.0",
-  "notes": "ORBIT 3.10.0\n• OMAGAD s'appelle maintenant ORBIT (l'app se renomme toute seule au premier lancement ; tes projets et réglages sont conservés)\n• Couleurs de l'app assorties au logo : accent bleu partout\n• Panneau DaVinci : nouveau nom et mêmes couleurs que l'app (réinstalle-le)",
-  "file": "updates/omagad-update-3.10.0.zip"
+  "version": "3.11.0",
+  "notes": "ORBIT 3.11.0\n• Nouveau module SYNC : synchronise automatiquement toutes tes caméras et ton enregistreur par le son (comme Syncaila)\n  – Exporte ta timeline DaVinci en FCP 7 XML, glisse-la dans SYNC, clique sur Synchroniser\n  – 4 niveaux de précision, seuil de correspondance, chronologie, choix du canal audio\n  – Timeline du résultat colorée selon la fiabilité, clips « à vérifier » marqués\n  – Corrections : retirer une correspondance, essayer une variante, détacher un clip\n  – Longues prises : mesure de la dérive d'horloge entre appareils\n  – Export d'un XML synchronisé, ou ouverture directe dans DaVinci (Studio)",
+  "file": "updates/omagad-update-3.11.0.zip"
 }
