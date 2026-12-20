@@ -1,5 +1,5 @@
 {
-  "version": "3.14.0",
-  "notes": "ORBIT 3.14.0\n• Nouveau module RUSH : une course sans fin sur 3 voies, façon runner de métro\n• Esquive les trains (ou monte dessus par les rampes), saute les barrières basses, glisse sous les hautes\n• Pièces, et 5 bonus : aimant, jetpack, score ×2, super baskets, bouclier\n• Boutique : bonus plus longs et tenues pour ton coureur, record et pièces sauvegardés\n• Clavier (← → ↑ ↓ / Espace) ou glisser à la souris ; la vitesse monte au fil de la course",
-  "file": "updates/omagad-update-3.14.0.zip"
+  "version": "3.15.0",
+  "notes": "ORBIT 3.15.0\n• RUSH passe en vraie 3D : coureur animé (course, saut, glissade, jetpack), trains modélisés avec rampes, barrières, pièces qui tournent, ombres et lumières\n• 3 maps au choix dans le menu : Metro City (jour), Neon Night (nuit néon), Sunset Coast (plage au coucher du soleil)\n• Décors générés à l'infini : immeubles, murs graffés, caténaires, portiques, palmiers, mer\n• Les tenues de la boutique changent aussi le sac, les semelles et le casque audio",
+  "file": "updates/omagad-update-3.15.0.zip"
 }
