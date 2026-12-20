@@ -1,5 +1,5 @@
 {
-  "version": "3.9.1",
-  "notes": "OMAGAD 3.9.1\n• Nouveau logo : trois clips verticaux en éventail\n• FETCH : la grande ligne orange qui traversait l'écran pendant l'analyse a disparu (c'était la roue de chargement, déformée)",
-  "file": "updates/omagad-update-3.9.1.zip"
+  "version": "3.9.2",
+  "notes": "OMAGAD 3.9.2\n• Nouveau logo : anneau en verre bleu (ciel → foncé)",
+  "file": "updates/omagad-update-3.9.2.zip"
 }
