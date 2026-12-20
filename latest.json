@@ -1,5 +1,5 @@
 {
-  "version": "3.12.1",
-  "notes": "ORBIT 3.12.1\n• SYNC : vérification finale sur le son brut (corrélation blanchie, insensible à l'acoustique de la salle) : chaque clip est recalé à l'échantillon près sur l'enregistreur\n• Les clips très courts (2 s) sont maintenant synchronisés grâce à l'horloge de la caméra + le son brut\n• Les clips se calent d'abord sur l'enregistreur (son de référence) plutôt que sur une longue prise caméra qui dérive\n• Fini les fausses alertes « à vérifier » : une mesure isolée décalée d'une mesure musicale ne marque plus un clip juste",
-  "file": "updates/omagad-update-3.12.1.zip"
+  "version": "3.12.2",
+  "notes": "ORBIT 3.12.2\n• SYNC : à l'export, chaque clip est arrondi à l'image par rapport à l'enregistreur (son de référence) : jamais plus d'une demi-image d'écart avec lui\n• Nouveau : correction de la dérive d'horloge des longues prises (GoPro, appareils photo…) : mesurée sur le son toutes les 4 min, la prise est recoupée et recalée si elle dérive de plus d'une image (option « fix clock drift of long takes » dans Extra Options)\n• Un appareil marqué « recorder » sert de son de référence même s'il contient de la vidéo\n• Export FCP 7 XML : la cadence est toujours la bonne (29,97 / 23,976…)",
+  "file": "updates/omagad-update-3.12.2.zip"
 }
