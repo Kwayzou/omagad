@@ -1,5 +1,5 @@
 {
-  "version": "3.12.0",
-  "notes": "ORBIT 3.12.0\n• SYNC refait à l'identique de Syncaila : même barre d'outils (IMPORT/RELOAD, track content, clip order, SYNCHRONIZE, stage, compteur synced, options, EXPORT), mêmes pistes CAM/REC avec formes d'onde, Advanced Fix Tool (wrong shift, wrong pair, reset fixes, resync) et barre « Sequence info »\n• Mêmes réglages : Sync Settings (track content, clip order, wave source, time source, search accuracy, match threshold), Extra Options (unsynced clips, overlaps, preserve cuts, cut/remove), Export Settings (nom - synced, storylines, suffixes), General Settings\n• Lit et écrit le FCPXML de DaVinci (en plus du FCP 7 XML) : la timeline synchronisée « … - synced.fcpxml » se réimporte directement\n• Étapes comme Syncaila : initial, pre-sync, time-synced, light touch, midway, last reach\n• Utilise le timecode et la date des fichiers pour ne plus confondre les boucles musicales d'un set DJ (testé sur la date BXL : même résultat que Syncaila sur 72 clips, et plus juste sur 5)",
-  "file": "updates/omagad-update-3.12.0.zip"
+  "version": "3.12.1",
+  "notes": "ORBIT 3.12.1\n• SYNC : vérification finale sur le son brut (corrélation blanchie, insensible à l'acoustique de la salle) : chaque clip est recalé à l'échantillon près sur l'enregistreur\n• Les clips très courts (2 s) sont maintenant synchronisés grâce à l'horloge de la caméra + le son brut\n• Les clips se calent d'abord sur l'enregistreur (son de référence) plutôt que sur une longue prise caméra qui dérive\n• Fini les fausses alertes « à vérifier » : une mesure isolée décalée d'une mesure musicale ne marque plus un clip juste",
+  "file": "updates/omagad-update-3.12.1.zip"
 }
