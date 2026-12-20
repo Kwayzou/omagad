@@ -1,5 +1,5 @@
 {
-  "version": "3.12.2",
-  "notes": "ORBIT 3.12.2\n• SYNC : à l'export, chaque clip est arrondi à l'image par rapport à l'enregistreur (son de référence) : jamais plus d'une demi-image d'écart avec lui\n• Nouveau : correction de la dérive d'horloge des longues prises (GoPro, appareils photo…) : mesurée sur le son toutes les 4 min, la prise est recoupée et recalée si elle dérive de plus d'une image (option « fix clock drift of long takes » dans Extra Options)\n• Un appareil marqué « recorder » sert de son de référence même s'il contient de la vidéo\n• Export FCP 7 XML : la cadence est toujours la bonne (29,97 / 23,976…)",
-  "file": "updates/omagad-update-3.12.2.zip"
+  "version": "3.13.0",
+  "notes": "ORBIT 3.13.0\n• Nouveau module DASH : un jeu de rythme façon Geometry Dash, directement dans ORBIT\n• 3 niveaux (Blue Orbit, Pink Stage, Red Declip), du facile au difficile, avec musique générée au tempo\n• Cube qui saute, vaisseau, tremplins, anneaux, mode entraînement avec points de passage, records et nombre d'essais\n• Espace / ↑ / clic pour sauter, Échap pause, R recommencer, M couper le son",
+  "file": "updates/omagad-update-3.13.0.zip"
 }
