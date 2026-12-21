@@ -1,5 +1,5 @@
 {
-  "version": "3.15.0",
-  "notes": "ORBIT 3.15.0\n• RUSH passe en vraie 3D : coureur animé (course, saut, glissade, jetpack), trains modélisés avec rampes, barrières, pièces qui tournent, ombres et lumières\n• 3 maps au choix dans le menu : Metro City (jour), Neon Night (nuit néon), Sunset Coast (plage au coucher du soleil)\n• Décors générés à l'infini : immeubles, murs graffés, caténaires, portiques, palmiers, mer\n• Les tenues de la boutique changent aussi le sac, les semelles et le casque audio",
-  "file": "updates/omagad-update-3.15.0.zip"
+  "version": "3.16.0",
+  "notes": "ORBIT 3.16.0\n• RESCUE refait sur le modèle de rsv.repair : même page sombre et épurée, même parcours en 3 temps (01 ton fichier .rsv → aperçu + infos → « Réparer la vidéo »)\n• Fiche du fichier : codec, résolution, cadence, échantillonnage, durée retrouvée et son, avec l'aperçu vidéo\n• Carte 02 « Clip de référence » quand il en faut un (son introuvable ou échec)\n• Compteurs (fichiers réparés, heures et données récupérées), « Comment ça marche » et questions fréquentes",
+  "file": "updates/omagad-update-3.16.0.zip"
 }
