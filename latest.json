@@ -1,5 +1,5 @@
 {
-  "version": "3.20.0",
-  "notes": "ORBIT 3.20.0\n• STAGE : deux boutons, « Générer » (analyse + choix des drops, sans export) et « Générer et exporter »\n• Nouveau studio de montage façon Dropfinder : liste des drops à gauche, toutes les caméras, aperçu en direct, timeline des drops et timeline complète du set\n• Menus de la timeline : Cadrage, Caméra (précédente / suivante, régénérer), Zoom, Texte, Drop (déplacer le drop, avant / après), ••• (scinder, fusionner, image par image)\n• Panneau Montage : réglages des drops et du multicam, « Recalculer ce drop », « Actualiser » (garde tes drops retouchés)\n• Panneau Couleur & Audio : ce drop ou tous les drops, Couleur auto, LUT, corrections, pistes son du set, volume et fondus\n• Panneau Exporter : MP4 (choix des drops, dossier, Qualité / Rapide) ou XML pour DaVinci Resolve, Premiere Pro, Final Cut\n• Passer d'un drop à l'autre sans quitter le studio ; les drops suivants sont préparés en avance",
-  "file": "updates/omagad-update-3.20.0.zip"
+  "version": "3.20.1",
+  "notes": "ORBIT 3.20.1\n• Studio STAGE : les caméras d'un drop sont préparées 3 par 3 en même temps, le studio s'ouvre et passe d'un drop à l'autre bien plus vite\n• Rappel 3.20 : « Générer » sans export, studio de montage façon Dropfinder (drops, caméras, aperçu, timeline des drops / complète, Montage, Couleur & Audio, Exporter)",
+  "file": "updates/omagad-update-3.20.1.zip"
 }
