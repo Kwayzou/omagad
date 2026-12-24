@@ -1,5 +1,5 @@
 {
-  "version": "3.20.1",
-  "notes": "ORBIT 3.20.1\n• Studio STAGE : les caméras d'un drop sont préparées 3 par 3 en même temps, le studio s'ouvre et passe d'un drop à l'autre bien plus vite\n• Rappel 3.20 : « Générer » sans export, studio de montage façon Dropfinder (drops, caméras, aperçu, timeline des drops / complète, Montage, Couleur & Audio, Exporter)",
-  "file": "updates/omagad-update-3.20.1.zip"
+  "version": "3.21.0",
+  "notes": "ORBIT 3.21.0\n• STAGE : durée des clips réglée comme Dropfinder, « Avant le drop » et « Après le drop (max) » en secondes\n• Par défaut : 1 min avant le drop, 20 s maximum après (calé en mesures entières, jamais plus que la durée « après »)\n• Réglable dans « Clips à fabriquer » et dans l'onglet Montage du studio ; « Actualiser » ou « Générer » recalcule les drops non retouchés\n• Menu Drop du studio : jusqu'à 3 min avant et 1 min après\n• Le choix Qualité / Rapide de l'export est maintenant bien gardé",
+  "file": "updates/omagad-update-3.21.0.zip"
 }
