@@ -1,5 +1,5 @@
 {
-  "version": "3.19.0",
-  "notes": "ORBIT 3.19.0\n• STAGE : nouvelle carte « Son du set » avec toutes les pistes son de la timeline (enregistreur, micro DJ, son de chaque caméra)\n• Coche celles qui sont le son du set, ▶ pour en écouter 20 s : seules les pistes cochées sont analysées et mises dans les clips\n• Avant, ORBIT mélangeait le son de toutes les caméras avec l'enregistreur : par défaut il ne prend plus que l'enregistreur (pas le micro)\n• Changer de pistes refait le mix et l'analyse (tempo, drops) au prochain « Générer et exporter » ; les clips retouchés à la main sont gardés\n• Glisser la timeline directement dans STAGE (3.18)",
-  "file": "updates/omagad-update-3.19.0.zip"
+  "version": "3.20.0",
+  "notes": "ORBIT 3.20.0\n• STAGE : deux boutons, « Générer » (analyse + choix des drops, sans export) et « Générer et exporter »\n• Nouveau studio de montage façon Dropfinder : liste des drops à gauche, toutes les caméras, aperçu en direct, timeline des drops et timeline complète du set\n• Menus de la timeline : Cadrage, Caméra (précédente / suivante, régénérer), Zoom, Texte, Drop (déplacer le drop, avant / après), ••• (scinder, fusionner, image par image)\n• Panneau Montage : réglages des drops et du multicam, « Recalculer ce drop », « Actualiser » (garde tes drops retouchés)\n• Panneau Couleur & Audio : ce drop ou tous les drops, Couleur auto, LUT, corrections, pistes son du set, volume et fondus\n• Panneau Exporter : MP4 (choix des drops, dossier, Qualité / Rapide) ou XML pour DaVinci Resolve, Premiere Pro, Final Cut\n• Passer d'un drop à l'autre sans quitter le studio ; les drops suivants sont préparés en avance",
+  "file": "updates/omagad-update-3.20.0.zip"
 }
