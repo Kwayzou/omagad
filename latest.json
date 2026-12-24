@@ -1,5 +1,5 @@
 {
-  "version": "3.17.0",
-  "notes": "ORBIT 3.17.0\n• STAGE : nouvelle reconnaissance des drops, calée sur Dropfinder (testée sur la date Fol Amour)\n• Le set est suivi temps par temps (le tempo du DJ peut dériver) : chaque drop tombe pile sur le retour du kick, plus de clips décalés\n• Les vrais drops passent devant : breaks longs, montées, retour du kick et de la basse ; les simples creux ne sont plus pris pour des drops\n• Les roulements de kick et les coupures courtes sont reconnus ; 30 s minimum entre deux drops, comme Dropfinder\n• Plus de longs passages sans clip : le meilleur départ de phrase est ajouté quand rien n'a été trouvé pendant ~1 min 30\n• BPM affiché plus juste",
-  "file": "updates/omagad-update-3.17.0.zip"
+  "version": "3.18.0",
+  "notes": "ORBIT 3.18.0\n• STAGE : glisse ta timeline (.xml, .fcpxml ou .fcpxmld) directement dans le module, plus besoin de passer par « Choisir la timeline »\n• Tu peux la déposer n'importe où dans STAGE, même quand une autre date est ouverte : le cadre s'allume, elle s'importe aussitôt\n• Le bouton « Choisir la timeline » reste là si tu préfères",
+  "file": "updates/omagad-update-3.18.0.zip"
 }
