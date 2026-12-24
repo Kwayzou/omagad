@@ -1,5 +1,5 @@
 {
-  "version": "3.16.0",
-  "notes": "ORBIT 3.16.0\n• RESCUE refait sur le modèle de rsv.repair : même page sombre et épurée, même parcours en 3 temps (01 ton fichier .rsv → aperçu + infos → « Réparer la vidéo »)\n• Fiche du fichier : codec, résolution, cadence, échantillonnage, durée retrouvée et son, avec l'aperçu vidéo\n• Carte 02 « Clip de référence » quand il en faut un (son introuvable ou échec)\n• Compteurs (fichiers réparés, heures et données récupérées), « Comment ça marche » et questions fréquentes",
-  "file": "updates/omagad-update-3.16.0.zip"
+  "version": "3.17.0",
+  "notes": "ORBIT 3.17.0\n• STAGE : nouvelle reconnaissance des drops, calée sur Dropfinder (testée sur la date Fol Amour)\n• Le set est suivi temps par temps (le tempo du DJ peut dériver) : chaque drop tombe pile sur le retour du kick, plus de clips décalés\n• Les vrais drops passent devant : breaks longs, montées, retour du kick et de la basse ; les simples creux ne sont plus pris pour des drops\n• Les roulements de kick et les coupures courtes sont reconnus ; 30 s minimum entre deux drops, comme Dropfinder\n• Plus de longs passages sans clip : le meilleur départ de phrase est ajouté quand rien n'a été trouvé pendant ~1 min 30\n• BPM affiché plus juste",
+  "file": "updates/omagad-update-3.17.0.zip"
 }
